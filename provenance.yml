@@ -5,6 +5,9 @@ artifacts:
   agentic-access/klaviyo-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/klaviyo-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   asyncapi/klaviyo-webhooks-asyncapi.yaml:
     method: unknown
     evidence: no authorship recorded
@@ -12,6 +15,12 @@ artifacts:
     method: searched
     evidence: declared in the artifact
   capabilities/klaviyo-capability-edges.yml:
+    method: unknown
+    evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
     method: unknown
     evidence: no authorship recorded
   changelog/klaviyo-changelog.yml:
@@ -155,6 +164,9 @@ artifacts:
   collections/klaviyo.postman_collection.json:
     method: derived
     evidence: openapi/klaviyo
+  compliance/klaviyo-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
   components/klaviyo-components.yml:
     method: searched
     evidence: declared in the artifact
@@ -164,8 +176,17 @@ artifacts:
   conventions/klaviyo-conventions.yml:
     method: searched
     evidence: declared in the artifact
+  data-license/klaviyo-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
   data-model/klaviyo-data-model.yml:
     method: derived
+    evidence: declared in the artifact
+  deprecation/klaviyo-deprecation-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
+  eligibility/klaviyo-eligibility.yml:
+    method: harvested
     evidence: declared in the artifact
   errors/klaviyo-problem-types.yml:
     method: searched
@@ -180,6 +201,9 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   heartbeat/2026-11-06.yml:
+    method: unknown
+    evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
     method: unknown
     evidence: no authorship recorded
   integrations/_index.yml:
@@ -3776,7 +3800,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -3840,6 +3864,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-02T082323.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/klaviyo-lifecycle.yml:
@@ -4143,6 +4170,9 @@ artifacts:
   postman/klaviyo-webhooks-api.postman_collection.json:
     method: derived
     evidence: openapi/klaviyo-webhooks-api
+  privacy/klaviyo-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/klaviyo-rate-limits.yml:
     method: searched
     evidence: declared in the artifact
@@ -4193,6 +4223,9 @@ artifacts:
     evidence: declared in the artifact
   sla/klaviyo-sla.yml:
     method: generated
+    evidence: declared in the artifact
+  terms/klaviyo-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
   vocabulary/klaviyo-vocabulary.yml:
     method: unknown
